@@ -3,7 +3,8 @@
 **MidValut-AI** is a secure, production-oriented healthcare interoperability and intelligence platform for managing patient records, consent-aware data exchange, HL7 FHIR R4 interoperability, and AI-assisted medical document summarization.
 
 > **Author / Maintainer:** N J Bala Manikantan  
-> **Repository:** https://github.com/Njbalamani/MIDVALUT-AI
+> **Repository:** https://github.com/Njbalamani/MIDVALUT-AI  
+> **Project Folder:** `MidValut-AI/` (full source code inside this folder)
 
 ---
 
@@ -144,33 +145,34 @@ erDiagram
 ## Project Structure
 
 ```text
-MidValut-AI/
-├── backend/                 # FastAPI backend
-│   ├── app/
-│   │   ├── api/v1/          # REST endpoints (auth, patients, fhir, docs, audit, etc.)
-│   │   ├── core/            # config, security (JWT/RBAC)
-│   │   ├── db/              # SQLAlchemy session/base
-│   │   ├── models/          # ORM models
-│   │   ├── schemas/         # Pydantic schemas
-│   │   ├── services/        # audit, FHIR, document AI services
-│   │   └── tests/           # pytest API tests
-│   ├── alembic/             # migration scaffold
-│   ├── requirements.txt
-│   ├── seed.py
-│   └── .env.example
-├── frontend/                # React + TypeScript frontend
-│   ├── src/
-│   │   ├── api/             # API client
-│   │   ├── components/      # layout/UI
-│   │   ├── context/         # auth context
-│   │   ├── pages/           # app pages
-│   │   └── types/
-│   ├── package.json
-│   └── .env.example
-├── docs/                    # Architecture, DB, API, security, FHIR, testing guides
-├── .gitignore
-├── LICENSE
-└── README.md
+MIDVALUT-AI/                         # GitHub repository (main)
+├── README.md                        # Professional project README (this file)
+└── MidValut-AI/                     # Main project folder (full application)
+    ├── README.md                    # Same professional README
+    ├── LICENSE                      # MIT License (N J Bala Manikantan)
+    ├── backend/                     # FastAPI backend
+    │   ├── app/
+    │   │   ├── api/v1/              # REST endpoints (auth, patients, fhir, docs, audit, etc.)
+    │   │   ├── core/                # config, security (JWT/RBAC)
+    │   │   ├── db/                  # SQLAlchemy session/base
+    │   │   ├── models/              # ORM models
+    │   │   ├── schemas/             # Pydantic schemas
+    │   │   ├── services/            # audit, FHIR, document AI services
+    │   │   └── tests/               # pytest API tests
+    │   ├── alembic/                 # migration scaffold
+    │   ├── requirements.txt
+    │   ├── seed.py
+    │   └── .env.example
+    ├── frontend/                    # React + TypeScript frontend
+    │   ├── src/
+    │   │   ├── api/                 # API client
+    │   │   ├── components/          # layout/UI
+    │   │   ├── context/             # auth context
+    │   │   ├── pages/               # app pages
+    │   │   └── types/
+    │   ├── package.json
+    │   └── .env.example
+    └── docs/                        # Architecture, DB, API, security, FHIR, testing guides
 ```
 
 ## Requirements
@@ -181,7 +183,7 @@ MidValut-AI/
 - Git
 - (Optional) PostgreSQL 15+ and Redis 7+
 
-### Backend Python Packages (from `backend/requirements.txt`)
+### Backend Python Packages (install via `requirements.txt`)
 - fastapi, uvicorn
 - sqlalchemy, psycopg2-binary, alembic
 - pydantic, pydantic-settings, email-validator
@@ -191,7 +193,7 @@ MidValut-AI/
 - pypdf, Pillow
 - pytest, pytest-asyncio
 
-### Frontend Packages (from `frontend/package.json`)
+### Frontend Packages (install via `package.json`)
 - react, react-dom, react-router-dom
 - recharts, lucide-react
 - typescript, vite, tailwindcss, postcss, autoprefixer
@@ -201,7 +203,7 @@ MidValut-AI/
 ### 1. Clone the repository
 ```powershell
 git clone https://github.com/Njbalamani/MIDVALUT-AI.git
-cd MIDVALUT-AI
+cd MIDVALUT-AI\MidValut-AI
 ```
 
 ### 2. Backend setup
@@ -231,14 +233,14 @@ DATABASE_URL=postgresql+psycopg2://postgres:postgres@localhost:5432/medvault
 
 ### Start Backend (Terminal 1)
 ```powershell
-cd D:\MidValut-AI\backend
+cd MIDVALUT-AI\MidValut-AI\backend
 .\.venv\Scripts\python.exe .\seed.py
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
 ```
 
 ### Start Frontend (Terminal 2)
 ```powershell
-cd D:\MidValut-AI\frontend
+cd MIDVALUT-AI\MidValut-AI\frontend
 npm run dev
 ```
 
@@ -286,28 +288,28 @@ All demo users use password: **`Password123!`** (synthetic seed data)
 ## Testing
 
 ```powershell
-cd D:\MidValut-AI\backend
+cd MIDVALUT-AI\MidValut-AI\backend
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
 Frontend build check:
 ```powershell
-cd D:\MidValut-AI\frontend
+cd MIDVALUT-AI\MidValut-AI\frontend
 npm run build
 ```
 
 ## Documentation
 
-- [`docs/SYSTEM_ARCHITECTURE.md`](docs/SYSTEM_ARCHITECTURE.md)
-- [`docs/DATABASE_SCHEMA.md`](docs/DATABASE_SCHEMA.md)
-- [`docs/API_DOCUMENTATION.md`](docs/API_DOCUMENTATION.md)
-- [`docs/SECURITY_DOCUMENTATION.md`](docs/SECURITY_DOCUMENTATION.md)
-- [`docs/FHIR_INTEROPERABILITY.md`](docs/FHIR_INTEROPERABILITY.md)
-- [`docs/INSTALLATION_GUIDE.md`](docs/INSTALLATION_GUIDE.md)
-- [`docs/TESTING_GUIDE.md`](docs/TESTING_GUIDE.md)
+- [`MidValut-AI/docs/SYSTEM_ARCHITECTURE.md`](MidValut-AI/docs/SYSTEM_ARCHITECTURE.md)
+- [`MidValut-AI/docs/DATABASE_SCHEMA.md`](MidValut-AI/docs/DATABASE_SCHEMA.md)
+- [`MidValut-AI/docs/API_DOCUMENTATION.md`](MidValut-AI/docs/API_DOCUMENTATION.md)
+- [`MidValut-AI/docs/SECURITY_DOCUMENTATION.md`](MidValut-AI/docs/SECURITY_DOCUMENTATION.md)
+- [`MidValut-AI/docs/FHIR_INTEROPERABILITY.md`](MidValut-AI/docs/FHIR_INTEROPERABILITY.md)
+- [`MidValut-AI/docs/INSTALLATION_GUIDE.md`](MidValut-AI/docs/INSTALLATION_GUIDE.md)
+- [`MidValut-AI/docs/TESTING_GUIDE.md`](MidValut-AI/docs/TESTING_GUIDE.md)
 
 ## License
 
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**. See the [LICENSE](MidValut-AI/LICENSE) file for details.
 
 **Copyright (c) 2026 N J Bala Manikantan**
