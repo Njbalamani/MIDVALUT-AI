@@ -1,0 +1,4 @@
+﻿from fastapi import FastAPI
+
+# Minimal alembic env alternative note: use alembic for migrations in production.
+# This project includes alembic scaffolding; for local dev, Base.metadata.create_all() runs on startup.
