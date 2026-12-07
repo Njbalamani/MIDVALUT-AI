@@ -147,6 +147,7 @@ erDiagram
 ```text
 MIDVALUT-AI/                         # GitHub repository (main)
 ├── README.md                        # Professional project README (this file)
+├── LICENSE                          # MIT License (N J Bala Manikantan)
 └── MidValut-AI/                     # Main project folder (full application)
     ├── README.md                    # Same professional README
     ├── LICENSE                      # MIT License (N J Bala Manikantan)
@@ -310,6 +311,7 @@ npm run build
 
 ## License
 
-This project is licensed under the **MIT License**. See the [LICENSE](MidValut-AI/LICENSE) file for details.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
 **Copyright (c) 2026 N J Bala Manikantan**
+
